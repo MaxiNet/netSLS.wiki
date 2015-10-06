@@ -32,7 +32,8 @@ All logging of the core parts (FronendServer, WorkerClient) is done on the hosts
 services and configured by the corresponding `MaxiNet.cfg` files.
 
 However, the logging of the MaxiNet experiment (application), which is started inside the Network
-Emulator, is configured via the `network_emulator/logging.cfg` file.  
+Emulator, is handled by the Network Emulator and can be configured in the
+`network_emulator/logging.cfg` file.  
 To change the desired log level or to assign its output to another handler, modify the corresponding
 block:
 
