@@ -80,7 +80,7 @@ netSLS to compare TCP to [[Varys|http://varys.net]], which until now however has
 legacy reasons the _Coflow_ concept of Varys is still part of the API but can be ignored for now.
 
 These are the RPC methods:
-  * `start_simulation(topology)` Resets the network emulator and starts a new MaxiNet experiment
+  * `start_simulation(topology)` Resets the Network Emulator and starts a new MaxiNet experiment
       with the given topology.
   * `register_coflow(coflow_id)` Varys specific.
   * `unregister_coflow(coflow_id)` Varys specific.
